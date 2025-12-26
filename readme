@@ -1,0 +1,6 @@
+cd ~/Desktop/"ip project"
+ls Images
+
+source venv/bin/activate
+python topic1.py
+python topic9.py
